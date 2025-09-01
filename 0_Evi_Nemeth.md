@@ -1,0 +1,16 @@
+- Evi wrote UNIX AND LINUX SYSTEM ADMINISTRATION HANDBOOK 3 decades ago
+- mathematician and cryptographer
+- University of Colorado at Bourlder
+- Wonderland sailboat - 2001
+- historic schooner Nina
+- Tenets
+---
+- Be conservative in what you send and liberal in what you receive (Postel's Law)
+- Be liberal in who you hire, but fire early.
+- Don't use weasel words.
+- Undergraduates are the secret superpower
+- You can never use too much red ink.
+- You don't really understand something until you've implemented it.
+- It's always time for sushi.
+- Be willing to try something twice.
+- Always use **sudo**.
