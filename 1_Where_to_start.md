@@ -1,0 +1,15 @@
+## ESSENTIAL DUTIES OF A SYSTEM ADMINISTRATOR
+--- 
+- Controlling Access
+- Adding Hardware
+- Automating tasks
+- Overseeing backups
+- Installing and upgrading software
+- Monitoring: Working around a problem is usually faster than taking the time to document and report it, and users internal to an organization often follow the path of least resistance.
+- Troubleshooting
+- Maintaining local documentation
+- Vigilantly monitoring security
+- Tuning performance
+- Developing site policies
+- Working with vendors
+- Fire fighting
